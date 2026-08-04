@@ -1,17 +1,48 @@
-# app_demo_listview
+# 📱 Flutter ListView & GridView Demo
 
-A new Flutter project.
+Une application Flutter développée pour apprendre et maîtriser les principaux widgets de navigation et d'affichage de listes.
 
-## Getting Started
+## ✨ Fonctionnalités
 
-This project is a starting point for a Flutter application.
+- 📋 ListView
+- 📋 ListView.builder
+- 📋 ListView.separated
+- 🧱 GridView.builder
+- 🎨 Cards et ListTile
+- 🖼️ Chargement d'images depuis Internet
+- 📱 Interface Material Design
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+## 🛠️ Technologies utilisées
+
+- Flutter
+- Dart
+- Material Design
+
+---
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/ousmane33459/app_demo_listview.git
+cd app_demo_listview
+flutter pub get
+flutter run
+```
+
+---
+
+## 👨‍💻 Auteur
+
+**Ousmane SANE**
+
+GitHub : https://github.com/ousmane33459
+
+---
+
+## 📄 Licence
+
+Projet développé dans un but pédagogique.
